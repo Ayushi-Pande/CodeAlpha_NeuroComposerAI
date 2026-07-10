@@ -1,0 +1,9 @@
+Flask
+numpy
+pandas
+music21
+pretty_midi
+mido
+matplotlib
+joblib
+tqdm

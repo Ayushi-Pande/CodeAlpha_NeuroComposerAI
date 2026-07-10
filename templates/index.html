@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        NeuroComposer AI
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <h2>
+                    NeuroComposer
+                </h2>
+
+                <span>
+                    AI Music Generator
+                </span>
+
+            </div>
+
+            <nav>
+
+                <ul>
+
+                    <li>
+                        Dashboard
+                    </li>
+
+                    <li>
+                        Generate Music
+                    </li>
+
+                    <li>
+                        Analytics
+                    </li>
+
+                    <li>
+                        Downloads
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </aside>
+
+        <!-- Main -->
+
+        <main class="content">
+
+            <!-- Hero -->
+
+            <section class="hero">
+
+                <h1>
+                    AI Music Generation Studio
+                </h1>
+
+                <p>
+                    Generate original MIDI music using
+                    artificial intelligence and emotion-based
+                    composition.
+                </p>
+
+            </section>
+
+            <!-- Stats -->
+
+            <section class="stats-grid">
+
+                <div class="card">
+
+                    <h3>
+                        Dataset Files
+                    </h3>
+
+                    <p id="dataset-files">
+                        Loading...
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>
+                        AI Status
+                    </h3>
+
+                    <p>
+                        Active
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>
+                        Generated Songs
+                    </h3>
+
+                    <p id="generated-count">
+                        0
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- Generator -->
+
+            <section class="generator-card">
+
+                <h2>
+                    Generate New Music
+                </h2>
+
+                <label>
+                    Select Emotion
+                </label>
+
+                <select id="emotion">
+
+                    <option value="happy">
+                        Happy
+                    </option>
+
+                    <option value="sad">
+                        Sad
+                    </option>
+
+                    <option value="calm">
+                        Calm
+                    </option>
+
+                    <option value="energetic">
+                        Energetic
+                    </option>
+
+                </select>
+
+                <button
+                    id="generate-btn">
+
+                    Generate Music
+                </button>
+
+                <div id="result">
+
+                </div>
+
+            </section>
+
+            <!-- Download -->
+
+            <section class="download-card">
+
+                <h2>
+                    Download Generated MIDI
+                </h2>
+
+                <a
+                    href="/api/download"
+                    class="download-btn">
+
+                    Download MIDI File
+
+                </a>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script
+        src="{{ url_for('static',
+        filename='js/app.js') }}">
+    </script>
+
+</body>
+
+</html>
