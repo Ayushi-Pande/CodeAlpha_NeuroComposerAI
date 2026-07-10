@@ -407,13 +407,13 @@ CodeAlpha Artificial Intelligence Internship
 
 # 👨‍💻 Developer
 
-**Name:** [Your Name]
+**Name:** Ayushi Pandey
 
-**GitHub:** [Your GitHub Profile]
+**GitHub:** https://github.com/Ayushi-Pande
 
-**LinkedIn:** [Your LinkedIn Profile]
+**LinkedIn:** www.linkedin.com/in/ayushi-pandey-ai
 
-**Email:** [Your Email Address]
+**Email:** ayushipande222161@gmail.com
 
 ---
 
